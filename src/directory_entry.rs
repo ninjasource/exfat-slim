@@ -393,16 +393,16 @@ bitflags! {
         /// The value `ReadOnly`, at bit position `0`.
         const ReadOnly = 0b0000_0001;
 
-        /// The value `ReadOnly`, at bit position `1`.
+        /// The value `Hidden`, at bit position `1`.
         const Hidden = 0b0000_0010;
 
-        /// The value `ReadOnly`, at bit position `2`.
+        /// The value `System`, at bit position `2`.
         const System = 0b0000_0100;
 
-        /// The value `ReadOnly`, at bit position `4`.
+        /// The value `Directory`, at bit position `4`.
         const Directory = 0b0001_0000;
 
-        /// The value `ReadOnly`, at bit position `5`.
+        /// The value `Archive`, at bit position `5`.
         const Archive = 0b0010_0000;
     }
 }
@@ -846,7 +846,7 @@ mod tests {
         193, 0, 98, 0, 117, 0, 116, 0, 32, 0, 111, 0, 107, 0, 32, 0, 49, 0, 50, 0, 51, 0, 32, 0, 45, 0, 32, 0, 116, 0, 111, 0,
         193, 0, 32, 0, 117, 0, 115, 0, 101, 0, 32, 0, 97, 0, 115, 0, 32, 0, 97, 0, 110, 0, 32, 0, 101, 0, 120, 0, 102, 0, 97, 0,
         193, 0, 116, 0, 32, 0, 110, 0, 97, 0, 109, 0, 101, 0, 32, 0, 62, 216, 128, 221, 32, 0, 115, 0, 111, 0, 32, 0, 116, 0, 104, 0,
-        193, 0, 101, 0, 114, 0, 101, 0, 46, 0, 84, 0, 120, 0, 116, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 
+        193, 0, 101, 0, 114, 0, 101, 0, 46, 0, 84, 0, 120, 0, 116, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
     ];
 
     #[rustfmt::skip]
