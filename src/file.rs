@@ -285,6 +285,21 @@ impl Metadata {
         self.details.attributes.contains(FileAttributes::Archive)
     }
 
+    /// Returns true if the file is marked read-only
+    pub fn is_read_only(&self) -> bool {
+        self.details.attributes.contains(FileAttributes::ReadOnly)
+    }
+
+    /// Returns true if the file is marked hidden
+    pub fn is_hidden(&self) -> bool {
+        self.details.attributes.contains(FileAttributes::Hidden)
+    }
+
+    /// Returns true if the file is marked system
+    pub fn is_system(&self) -> bool {
+        self.details.attributes.contains(FileAttributes::System)
+    }
+
     /// Returns the created timestamp of the file or directory
     pub fn created(&self) -> Timestamp {
         Timestamp::decode(self.details.created)
